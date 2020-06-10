@@ -5,3 +5,7 @@
 3. Your profile image is stored in img/about (where you will see images with names of people and this is the image which is referenced in _pages/about.md).
 
 4. Introduce yourself on Slack community channel #community.
+
+5. Feel free to support our organization on LinkedIn by following https://www.linkedin.com/company/atomiv.
+
+6. Feel free to add your position as an Author (or whatever you see as appropriate title) on your LinkedIn Work Experience section, to promote both yourself and Atomiv. 
