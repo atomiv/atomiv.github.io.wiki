@@ -1,4 +1,4 @@
-1. All documentation is stored in the folder _pages/framework
+1. All documentation is stored in the folder https://github.com/atomiv/atomiv.github.io/tree/master/_pages/framework
 
 2. You can open up subfolders (e.g. 01-project-management, 03-software-architecture, etc.) and inside you will find the existing pages.
 
