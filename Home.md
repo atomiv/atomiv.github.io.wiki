@@ -6,6 +6,4 @@ Welcome to the atomiv.github.io wiki!
 
 [Writing Content](https://github.com/atomiv/atomiv.github.io/wiki/Writing-Content) - Provides instructions for writing the actual content
 
-If you have any additional questions, feel free to write in our Slack #support channel.
-
-If you have any general ideas, you can discuss them via the Slack #ideas channel.
+If you have any additional ideas or questions, feel free to write in our Slack #community channel.
