@@ -1,3 +1,12 @@
+Please note: If the page added or deleted is the first item in the category/folder, then the _data.navigation.yml file needs to be updated as well.
+
+(The page subtitle and suburl needs to be updated)
+
+  subcategories:    
+  - subtitle: foundation
+    suburl: /framework/foundation/overview
+
+-------------------------------------------------------------------------------------------------
 1. To add a new page:
 
 Go into the folder where you want to craete the page e.g.
