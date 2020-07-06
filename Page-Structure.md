@@ -24,59 +24,60 @@ category: big-data
 
 Note: category is the name of the folder the page is in.
 
-Go into _config.yml
+Go into _data
+Go into framework.yml or templates.yml
 
 In the file find:
 
-collections:
-  framework:
-    output: true
-    order:
-      - foundation/overview.md
-      - foundation/principles.md
+- title: Foundation
+  url: foundation
+  submenuitems:
+    - page: Overview
+      url: /framework/foundation/overview
+    - page: Principles
+      url: /framework/foundation/principles
 
-Note: collections can be 'framework, templates etc'.
+Add your entry (the location of your page in the list will determine the page's location in the sidebar):
+- page:
+  url:
 
-Go into the collection e.g. framework:
-Add the file name, and the folder the page is in, with the .md extension
-The order of the page is based on it's location in the list of pages.
-  
-e.g. below the existing list of pages add
-      - foundation/business-case.md
 
 # To move an existing page
 
-Go into _config.yml
+Go into _data
+Go into framework.yml or templates.yml
 
 In the file find:
 
-collections:
-  framework:
-    output: true
-    order:
-      - foundation/overview.md
-      - foundation/principles.md
+- title: Foundation
+  url: foundation
+  submenuitems:
+    - page: Overview
+      url: /framework/foundation/overview
+    - page: Principles
+      url: /framework/foundation/principles
 
-Note: collections can be 'framework, templates etc'.
+Change the order of the submenu item 
+- page: 
+  url:
 
-Go into the collection e.g. framework:
-Add the file name, and the folder the page is in, with the .md extension
-The order of the page is based on it's location in the list of pages.
-
-e.g. below the existing list of pages add
-      - foundation/business-case.md
 
 # To delete an existing page
 
 Delete the .md file from it's location
 e.g content > _framework > foundation > overview.md
 
-Go into _config.yml
+Go into _data
+Go into framework.yml or templates.yml
+
 In the file find:
 
-collections:
-  framework:
-    output: true
-    order:
-      - foundation/overview.md (DELETE THIS LINE)
-      - foundation/principles.md
+- title: Foundation
+  url: foundation
+  submenuitems:
+    - page: Overview
+      url: /framework/foundation/overview
+    - page: Principles
+      url: /framework/foundation/principles
+
+Delete the submenu item ('page' and 'url').
