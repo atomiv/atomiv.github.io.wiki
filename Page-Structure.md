@@ -8,7 +8,7 @@ Please note: If the page added or deleted is the first item in the category/fold
 
 -------------------------------------------------------------------------------------------------
 
-1. To add a new page:
+# To add a new page
 
 Go into the folder where you want to craete the page e.g.
 content > _framework > big-data
@@ -45,9 +45,7 @@ The order of the page is based on it's location in the list of pages.
 e.g. below the existing list of pages add
       - foundation/business-case.md
 
---------------------------------------------------------------
-
-2. To move an existing page:
+# To move an existing page:
 
 Go into _config.yml
 
@@ -69,9 +67,7 @@ The order of the page is based on it's location in the list of pages.
 e.g. below the existing list of pages add
       - foundation/business-case.md
 
-------------------------------------------------------------------
-
-3. To delete an existing page:
+# To delete an existing page:
 
 Delete the .md file from it's location
 e.g content > _framework > foundation > overview.md
