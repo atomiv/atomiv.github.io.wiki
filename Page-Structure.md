@@ -9,75 +9,31 @@ Please note: If the page added or deleted is the first item in the category/fold
 
 # To add a new page
 
-Go into the folder where you want to craete the page e.g.
-content > _framework > big-data
-or
-content > _templates > angular
+You can create a new .md page and add it to the relevant subfolder inside the "content" folder.
+* If you're adding a page for framework, go to content > _framework
+* If you're adding a page for templates, go to content > _templates
 
-Create the page there with an .md extension e.g.
-data-storage.md
+The .md pages should have title and category inside the header (see existing pages for examples).
+* title is the title for the page
+* category is the name of the folder where the page is located 
 
-Make sure that it is similar to the other pages e.g.:
-
-title: Your Title
-category: big-data
-
-Note: category is the name of the folder the page is in.
-
-Go into _data
-Go into framework.yml or templates.yml
-
-In the file find:
-
-- title: Foundation
-  url: foundation
-  submenuitems:
-    - page: Overview
-      url: /framework/foundation/overview
-    - page: Principles
-      url: /framework/foundation/principles
-
-Add your entry (the location of your page in the list will determine the page's location in the sidebar):
-- page:
-  url:
+Then, to ensure that the page appears in the navigation, go to the relevant file and add your entry:
+* If you're adding a page for framework, go to _data > framework.yml
+* If you're adding a page for templates, go to _data > templates.yml
 
 
 # To move an existing page
 
-Go into _data
-Go into framework.yml or templates.yml
+Go the the _data folder. 
 
-In the file find:
-
-- title: Foundation
-  url: foundation
-  submenuitems:
-    - page: Overview
-      url: /framework/foundation/overview
-    - page: Principles
-      url: /framework/foundation/principles
-
-Change the order of the submenu item 
-- page: 
-  url:
+Edit either framework.yml or templates.yml
 
 
 # To delete an existing page
 
-Delete the .md file from it's location
-e.g content > _framework > foundation > overview.md
+Delete the .md file from the content subfolder.
 
 Go into _data
 Go into framework.yml or templates.yml
 
-In the file find:
-
-- title: Foundation
-  url: foundation
-  submenuitems:
-    - page: Overview
-      url: /framework/foundation/overview
-    - page: Principles
-      url: /framework/foundation/principles
-
-Delete the submenu item ('page' and 'url').
+Delete the entry.
